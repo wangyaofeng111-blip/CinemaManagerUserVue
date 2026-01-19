@@ -1,0 +1,28 @@
+# 依赖包 (绝对不能上传，体积巨大)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# 操作系统生成的文件 (垃圾文件)
+.DS_Store
+Thumbs.db
+
+# 构建打包输出目录
+dist/
+build/
+
+# 环境变量文件 (可能包含敏感信息)
+.env
+.env.local
+.env.*.local
+
+# IDE 配置文件 (编辑器配置，不需要共享)
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
